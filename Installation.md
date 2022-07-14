@@ -1,6 +1,6 @@
 # Remote Server
 
-- create a docker group and add users to it so they will be able to access the docker socket without being root.
+- create a docker group (probably already exists) and add users to it so they will be able to access the docker socket without being root.
 https://docs.docker.com/engine/install/linux-postinstall/
 
 # Client
